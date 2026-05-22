@@ -1,0 +1,324 @@
+{
+  "info": {
+    "_postman_id": "b9c3d1cd-2034-4f87-9114-8de110d7b0ea",
+    "name": "nykaafashion",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "54364030",
+    "_collection_link": "https://go.postman.co/collection/54364030-b9c3d1cd-2034-4f87-9114-8de110d7b0ea?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Search suggestions",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "accept",
+            "value": "*/*"
+          },
+          {
+            "key": "accept-language",
+            "value": "en-US,en;q=0.9"
+          },
+          {
+            "key": "cache-control",
+            "value": "no-cache"
+          },
+          {
+            "key": "domain",
+            "value": "NYKAA_FASHION"
+          },
+          {
+            "key": "pragma",
+            "value": "no-cache"
+          },
+          {
+            "key": "priority",
+            "value": "u=1, i"
+          },
+          {
+            "key": "referer",
+            "value": "https://www.nykaafashion.com/?utm_content=ads&utm_source=GooglePaid&utm_medium=Search&utm_campaign=Search_NykaaFashion&utm_term=Brand_Core&gad_source=1&gad_campaignid=1672430043&gbraid=0AAAAAC968R2GSdiA8aYmMRZUhlrZUCebb&gclid=Cj0KCQjw_b_QBhCSARIsAP6hR4dbqeLhZojhzbAfWJmuCHUYOc9U5gMgYiu8eZ17w5clE5Cg1Th7YRkaAo-WEALw_wcB"
+          },
+          {
+            "key": "sec-ch-ua",
+            "value": "\"Chromium\";v=\"148\", \"Google Chrome\";v=\"148\", \"Not/A)Brand\";v=\"99\""
+          },
+          {
+            "key": "sec-ch-ua-mobile",
+            "value": "?0"
+          },
+          {
+            "key": "sec-ch-ua-platform",
+            "value": "\"Windows\""
+          },
+          {
+            "key": "sec-fetch-dest",
+            "value": "empty"
+          },
+          {
+            "key": "sec-fetch-mode",
+            "value": "cors"
+          },
+          {
+            "key": "sec-fetch-site",
+            "value": "same-origin"
+          },
+          {
+            "key": "user-agent",
+            "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+          },
+          {
+            "key": "x-csrf-token",
+            "value": "UO1XmH51Cu8CAeTm"
+          },
+          {
+            "key": "Cookie",
+            "value": "tm_stmp=1779438070130; rum_abMwebSort=23; bcookie=df505935-2af8-4045-aba6-3b8d824bd3e5; EXP_add-to-cart-nudge=atc-a; PHPSESSID=910b15f387ad48c4a4ec581b07c35e8d; EXP_prod=prod-a; EXP_search_dn_widgets=search_dn_widgets-a; EXP_checkout-ssr-mweb=variant-pci; EXP_checkout-ssr-dweb=variant-pci; EXP_login-nudge-plp=Variant1; _gcl_au=1.1.1542674205.1779438071; _gcl_gs=2.1.k1$i1779438069$u8179629; ck_click_id=Brand_Core; ck_source=Search; NYK_VISIT=df505935-2af8-4045-aba6-3b8d824bd3e5~1779438070968; EXP_speculation-rule-cart-ab=speculation-rule-cart-a; EXP_postorder_variant_ab=postorder_default_A; EXP_gamification-nudge=gamification-nudge-b; EXP_account_order_carousel=account_order_carousel-a; EXP_image-search=image-search-a; _ga=GA1.1.377864650.1779438072; _cs_c=0; WZRK_G=7c2964be8b254b70902b38c14b85ddc1; _fbp=fb.1.1779438072058.794424229100705540; _clck=bndpio%5E2%5Eg69%5E0%5E2333; _hp5_event_props.2101732631=%7B%7D; bm_ss=ab8e18ef4e; bm_so=60F83A5BA8637B18060BF7E61AADA51E52F8F6A42848D33B481A6EAD2EA25760~YAAQnPQ3Fz6Y7yueAQAAN5XJTge85cPYfLOeEXLlUP1xAMMhoCqbZPCdZKpoU1OGE8/QNx1RIibC4eSScKDBF4wsXf9Oqsw9BF/Yz0NSPUBpSzPLVf8vKCgt9N0NybYeEyzYWTAln4JKAq0rLTzIMz+v7TTsvCwm+LOWWKDrOX29YCSp18RXy+VWH7u6TSVyTvBcvZ//tHN7RKG7bSMOO08JMYWYio1vkHzi6PhdXhfn22pfgFBnw92A0iUU/tA37H2vu+u3JHamhobamHOsv3WAPxkLRaIt59GZh7t2D4ELDTb6WPMedm7CWw05AlQBorKqPAXgJQTkRQjrzJ0ZyU9lnq5W4DJM8FQgKOVMk0uFOOEgcKygJIF24TaSa5TrfsmQKp0Z190oLWNVFTYGHJmi3EMfEWuinwJmuDlneRBB9pL7Tuw5Bke+bGk+FLzmHIt9xtSVl0GL8w+zxe4NQTQqkWHk8Ia5uR+dkQ==; bm_sz=E7D1A75E9FDEA5CBC194662BEFF6B5A2~YAAQnPQ3Fz+Y7yueAQAAN5XJTh9RyzEp4zNGr1CnxC0xm1B0ihxYcYr9ausMUoYz9zZJTyHumaGva12+g11ilXZQ9Z801F33682j9GcO9eL65Sl7W7JzB10bkF2GQrOecMwNUfhfrVkNE/+lFohKJStz8g+O/f91CWfzq9eQoDB4y5VQD6fHzKsvtFfRvU0H43n9iETDxH9B+0U576COuqdLZFJ8e07U1lziNuyDAUiSUDXMxGGK1jf9XP7exQzGa/GvvN8/JanSwrtUP1uIieT2z7KLtx3HKu+Yve0tD6b3eLJ2DKjek2ubC9begZJBsIvt3ZF/Brcl2VdfEP6O4lbezmCcYa7xzjDV4h5tky190ZuPq7fN8gj1QsfE8ncLDs50ddI8McdES+03rACQyCsnCLmfrmIq/uPFCRoizubS26bZ9rscGuvOIw==~3686706~3420472; _abck=B3F004CC62457259CAA61A1910320D4B~0~YAAQnPQ3F7aY7yueAQAAWZfJTg+ur4xZqkSXpvn7utWfQzw5ngkLOA3+YMRKDeP7/jT3OIliUnVAWp5zbs3Wr86j5JaLgSGVQj7jcdXmA8K5AiIynAoBD9AmdgjtcGUwtz3pCpSkG8JNH0GLS54A2dzvVvZ8kjRzswe7X2/FY+dJg3qOt7godX/2Qw9PovNYMaVjeOn9OztEO//KfOOrSlOiUvMKUNJEFTm6zGynvmvvh04eaF1siiTCHZFQRGeSmMdRSRFDQ0aol4OTz1mBgqerwThW8i45MIjlN8/Kv4+AXFgIyCSuKCzkCqm1Xz9d0XqTBffH+UOPEao3VUYy0XiCSC4073qFCFgNuOrz1hHNNlkU1Z3eErPp8XUqXlHK7+TUx8gL1bBvg9GbAIrTwieE/0EwGbr72ziQWhGZ1sqTnozCfesuOMLF9Fax+gKQzJfvoaOy0jQ1Yr4R4/uBN3rNdLBqsSP2Tsbu43ShCwSD2a04Jm2/MTpNI6lDxBoArNo1FS0OXpAHRo7LHRLvpoiGQww7kbNkhOV8vDeN/HXZMPhV6Jqip0wTgYJXTuqwsSFgJirpyoOUfv2TcERZu3MCs9o+i+oWzJ1KAzNagmI+OPNs6e+fexIYIu3G2GS2aVXeyCrpf2zGOtfsJi7e6D3APz2aa3Ymy6JAg9FmyMqIkNtuOUcM0pnLV2xa9izkIA==~-1~-1~1779441670~AAQAAAAF%2f%2f%2f%2f%2f%2frM75LknAk2D7J0JKSKzvFxKhVIyrIFhCDs4UawUJB8DSYvk82ByD6mm45JQiYaiTO%2fo3tZIxEKq+8FwDqiSLgPVSPk2EmikXd0~-1; bm_lso=60F83A5BA8637B18060BF7E61AADA51E52F8F6A42848D33B481A6EAD2EA25760~YAAQnPQ3Fz6Y7yueAQAAN5XJTge85cPYfLOeEXLlUP1xAMMhoCqbZPCdZKpoU1OGE8/QNx1RIibC4eSScKDBF4wsXf9Oqsw9BF/Yz0NSPUBpSzPLVf8vKCgt9N0NybYeEyzYWTAln4JKAq0rLTzIMz+v7TTsvCwm+LOWWKDrOX29YCSp18RXy+VWH7u6TSVyTvBcvZ//tHN7RKG7bSMOO08JMYWYio1vkHzi6PhdXhfn22pfgFBnw92A0iUU/tA37H2vu+u3JHamhobamHOsv3WAPxkLRaIt59GZh7t2D4ELDTb6WPMedm7CWw05AlQBorKqPAXgJQTkRQjrzJ0ZyU9lnq5W4DJM8FQgKOVMk0uFOOEgcKygJIF24TaSa5TrfsmQKp0Z190oLWNVFTYGHJmi3EMfEWuinwJmuDlneRBB9pL7Tuw5Bke+bGk+FLzmHIt9xtSVl0GL8w+zxe4NQTQqkWHk8Ia5uR+dkQ==~1779438296989; _gcl_aw=GCL.1779438298.Cj0KCQjw_b_QBhCSARIsAP6hR4dbqeLhZojhzbAfWJmuCHUYOc9U5gMgYiu8eZ17w5clE5Cg1Th7YRkaAo-WEALw_wcB; NYK_PCOUNTER=2; _ga_DZ4MXZBLKH=GS2.1.s1779438071$o1$g1$t1779438298$j56$l0$h0; _hp5_let.2101732631=1779438299088; _hp5_meta.2101732631=%7B%22setPath%22%3A%7B%7D%2C%22userId%22%3A%223131100446034875%22%2C%22sessionId%22%3A%221442157158668360%22%2C%22sessionProperties%22%3A%7B%22time%22%3A1779438072270%2C%22id%22%3A%221442157158668360%22%2C%22initial_pageview_info%22%3A%7B%22time%22%3A1779438072270%2C%22id%22%3A%224036377808754521%22%2C%22title%22%3A%22Nykaa%20Fashion%20%E2%80%93%20Online%20Shopping%20of%20Clothes%20%26%20Accessories%20from%20Top%20Designers%22%2C%22url%22%3A%7B%22domain%22%3A%22www.nykaafashion.com%22%2C%22path%22%3A%22%2F%22%2C%22query%22%3A%22%3Futm_content%3Dads%26utm_source%3DGooglePaid%26utm_medium%3DSearch%26utm_campaign%3DSearch_NykaaFashion%26utm_term%3DBrand_Core%26gad_source%3D1%26gad_campaignid%3D1672430043%26gbraid%3D0AAAAAC968R2GSdiA8aYmMRZUhlrZUCebb%26gclid%3DCj0KCQjw_b_QBhCSARIsAP6hR4dbqeLhZojhzbAfWJmuCHUYOc9U5gMgYiu8eZ17w5clE5Cg1Th7YRkaAo-WEALw_wcB%22%2C%22hash%22%3A%22%22%7D%7D%2C%22search_keyword%22%3A%22%22%2C%22referrer%22%3A%22https%3A%2F%2Fwww.google.com%2F%22%2C%22utm%22%3A%7B%22source%22%3A%22GooglePaid%22%2C%22medium%22%3A%22Search%22%2C%22term%22%3A%22Brand_Core%22%2C%22content%22%3A%22ads%22%2C%22campaign%22%3A%22Search_NykaaFashion%22%7D%7D%7D; _cs_id=831a610c-0d83-a80b-9a3a-f9fb9a9ef844.1779438072.1.1779438299.1779438072.1768794831.1813602072370.1.x; _clsk=1mn0w9d%5E1779438299261%5E2%5E0%5Ex.clarity.ms%2Fcollect; NYK_ECOUNTER=4; bm_s=YAAQnPQ3FwOe7yueAQAAsq/JTgWdlPMRUIs9X9mmciKmGV3GW8Fg3FP6hiT1n+cOpzyhY2HO8UXnouA3I8JriLbm/ujA8h/QvZNBWx+sw0+u2z+o5ggc2TTKrhjqftXqTPmhvtP3OAp4ETTZdX+AZqfP+5NqwvX2X+O5EW3VfdE0Di+xwB2abQOdWi0NBuyBMX6P6RSvbwxeWK3IlagEMS2BoznpMOPJ/BW/K9nlJ2tjO1duU9KxyZXJMCQZ+aKgLy/fkOsLSJcx/kh7cwQzeuEnsP1JBVwCMw26jaeSqzBgmkBYmJDb8xYwIBAWWXL/CoYHQSFeKPlqWDcdDu+3pja9wgtbCgF4m8WYNQNpABVS/TazgQmdTAzO5nB8ktI8ZbBuzULooM50USTSUzoBrQISjqUpCyesIK/52ISgQtgtoL4Du59LWtV/wqWKwECLyDA7YWMPkIPPE+QaPMB70KYZwLtPeB590QQ9fVTA35Ks5tCveefTa9R5uKnZrbmjUGJ7nh83Z4DeZBKrKtpDs+QvJX/zRjqeS1fbjVCbngmynLhpEdXWXn7+LWHyKt1qrt8SCM57UgI9w29Qe0J0iQnyD2g0JbqXfQplBDWcXOeqOIZAs+IUbOKFKsfEU1TM0v88OGkkJsjHRb3Ro6Plp3US+u7RiaMc7fGKGvR3cLNIT3tdJY4YjtsbjvbC5s/JeqLsBCLCxy+uHoahy2ZIqlCTZjQoDg7ezcjLZsgooCTyJRtXiAGApHgCYr7iSAG4Gnm6m6U5x2+geamkuMUq7f1VSTe0prTw868/xreAEoEqrnrRaE19b0yoC0w0ERT5MJkIEXWHNAb7Q/o5nNnK/UcFwiX2XeFMuPBjgOY/xKs0Ah736+wy0aLYKXQpRbp0QzgQAvEL3ODPd5b03LdBqxLDLTCS; WZRK_S_WRK-4W9-R55Z=%7B%22p%22%3A2%2C%22s%22%3A1779438071%2C%22t%22%3A1779438418%7D; _cs_s=2.0.U.9.1779440291274"
+          }
+        ],
+        "url": {
+          "raw": "https://www.nykaafashion.com/rest/appapi/V2/search/suggestion?searchTerm=shirts%20for%20men",
+          "protocol": "https",
+          "host": [
+            "www",
+            "nykaafashion",
+            "com"
+          ],
+          "path": [
+            "rest",
+            "appapi",
+            "V2",
+            "search",
+            "suggestion"
+          ],
+          "query": [
+            {
+              "key": "searchTerm",
+              "value": "shirts%20for%20men"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "all_products",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "accept",
+            "value": "*/*"
+          },
+          {
+            "key": "accept-language",
+            "value": "en-US,en;q=0.9"
+          },
+          {
+            "key": "cache-control",
+            "value": "no-cache"
+          },
+          {
+            "key": "domain",
+            "value": "NYKAA_FASHION"
+          },
+          {
+            "key": "pragma",
+            "value": "no-cache"
+          },
+          {
+            "key": "priority",
+            "value": "u=1, i"
+          },
+          {
+            "key": "referer",
+            "value": "https://www.nykaafashion.com/catalogsearch/result/?q=Shirts+for+Men&searchType=SearchedFromSuggestions&internalSearchTerm=Shirts+for+Men&typedSearchTerm=shirts+for+men&suggestionType=query&authPage=login-mobile&p=6"
+          },
+          {
+            "key": "sec-ch-ua",
+            "value": "\"Chromium\";v=\"148\", \"Google Chrome\";v=\"148\", \"Not/A)Brand\";v=\"99\""
+          },
+          {
+            "key": "sec-ch-ua-mobile",
+            "value": "?0"
+          },
+          {
+            "key": "sec-ch-ua-platform",
+            "value": "\"Windows\""
+          },
+          {
+            "key": "sec-fetch-dest",
+            "value": "empty"
+          },
+          {
+            "key": "sec-fetch-mode",
+            "value": "cors"
+          },
+          {
+            "key": "sec-fetch-site",
+            "value": "same-origin"
+          },
+          {
+            "key": "user-agent",
+            "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+          },
+          {
+            "key": "x-csrf-token",
+            "value": "UO1XmH51Cu8CAeTm"
+          },
+          {
+            "key": "Cookie",
+            "value": "tm_stmp=1779438070130; rum_abMwebSort=23; bcookie=df505935-2af8-4045-aba6-3b8d824bd3e5; EXP_add-to-cart-nudge=atc-a; PHPSESSID=910b15f387ad48c4a4ec581b07c35e8d; EXP_prod=prod-a; EXP_search_dn_widgets=search_dn_widgets-a; EXP_checkout-ssr-mweb=variant-pci; EXP_checkout-ssr-dweb=variant-pci; EXP_login-nudge-plp=Variant1; _gcl_au=1.1.1542674205.1779438071; _gcl_gs=2.1.k1$i1779438069$u8179629; ck_click_id=Brand_Core; ck_source=Search; NYK_VISIT=df505935-2af8-4045-aba6-3b8d824bd3e5~1779438070968; EXP_speculation-rule-cart-ab=speculation-rule-cart-a; EXP_postorder_variant_ab=postorder_default_A; EXP_gamification-nudge=gamification-nudge-b; EXP_account_order_carousel=account_order_carousel-a; EXP_image-search=image-search-a; _ga=GA1.1.377864650.1779438072; _cs_c=0; WZRK_G=7c2964be8b254b70902b38c14b85ddc1; _fbp=fb.1.1779438072058.794424229100705540; _clck=bndpio%5E2%5Eg69%5E0%5E2333; _hp5_event_props.2101732631=%7B%7D; bm_ss=ab8e18ef4e; NF_LN=true; bm_so=688BBB8BD9F1F57BDAAFECDDB469A921D54188AF0505B11B1DA945738DCBFB4C~YAAQnvQ3F/12K0qeAQAAsJrRTge1J9wPOCcF2gsHABKp1RpD4cgxCBebMPufGY3tDXOSKhEhocnC2omgI/ul2SPMYOk6BELhltCDg+NOXr2MFDY71yjV35VYtEkhkjlPK9eZfgGDxlVYvKNqRbqn2BBCSf129Uw2/YVqQPgD7lZdr4KduOolN6etMZLrjiHdLkgX3N9eKzMse0hsIITqk+CzueXNFStigqoRND0+rMlqThynZKD6vsN/VZ2JrXI/Np/6BzEEZKW/DMm5zJi3tTko0px6j+r9rrr6zuJoAPZ16XGnIzJWXGREGu+FNPZvdY3EA+lZjpiTNEild9fI3Gm6OnJZ0/ErtMXbv1lU5JkzxjAnNVnrJpoIw89nQbnCdqzfTWbF1Ps2j/tnCvqkO5mqM0OsqloUAmQORFTNOo/BRUUkObWYS8GPGvr0N0nHooAZ8K03f9o40K95Gf2OduutxYoGyCRd9+p8eQ==; bm_sz=E7D1A75E9FDEA5CBC194662BEFF6B5A2~YAAQnvQ3F/52K0qeAQAAsJrRTh+juPPwYKk7ic06aLdAAjRz3uphU0GSRKOEbL4GdPHd0VC/Ul3UgY1aU5sxMmquimPJGXmL2Q/gt64pCKQeJ2w1tzxGqQn2LtevLvvKot+yENTPF1RIMGWyV+Fwri8OiYsEnQWPQRQVrDuYvydGqGtmg6OtBcmd9/xwDzZcosD8fd2EyfoRSLc1DEHCL0lWASzk2oVKXgj+zANHqYKk3xAI/8zu4nCPiZ8sdcaY9yHCjpYb28cIBIwIfHS7mJi0fVSKW8uOJs5uB633OhikT/SIPuEFcXLdOizPNEdkjEUqEm7KfoWHmULYxIb5rCvy4kP0kBeErh7yLWvlpEtjygLHYiIZY6bakXqQDlvm2LRKpHiEOqNS1IPNGx89JSa/iuxYh+7miBNRAwdVVCHGdB0rbL2VB2aoG8y+SUf84A3/64uxrgsXvx6j+C8=~3686706~3420472; _abck=B3F004CC62457259CAA61A1910320D4B~0~YAAQnvQ3F/N3K0qeAQAAjJvRTg9Godu4uNsS6Mp609b4kh8owBA+/NNjrExp02ljQV4Ec2f9Gu4ozq76LvjNr4Rh61lRm0Zz/vmnYchQ5FKhWFLPQZHB9dnqjYAgd1gLTlfkrho0eQJDVuIbW5IW7MutbrmxYjYeYuMWaNuLK/y0+wJCc2hc7kKeoo29sJa0V3EvB/YaVsGEEOK8iRuTb0puKcaF+BqUOMvtl4ZahbDKyedyxytxUY6E1dLDtmm99Ltr5IHDoQ5/bvUf2U1BVNe7rF9A+M+J1ozqmXOmEjjzSFcUNvcvAew4LVKqycnfC8gDPuhdt+vQvUkwTs15PA0gG0YNXtYuIcz4GgrpS2wbBJ9LVQtQiTD/Bpj7X2/2OOavRQpEtGOYb6nLe5y6Wgw2YSL/B9c/oz91dalyfTHvd4Z3au2z3DTgggcfN9tbwDJCZuUinC3/QhLIIX7NNeIIbGEdIMN3YVeIc4MwjlwUiFGMYMipETfWPqTlDPJV8cXtrnjDjjjRAemg/2i9jXSKIEXwZXWigv0FP7MCDIfw0N6nm1SK5WSK4tYL5d74+j6C6wBK5w+RsYCdVs+0q2VqlacoRmqOX8fcXNLSp3Pro59/YaW27qcy6pPs5AwN7AIMB6BDDbsERKbI6JWItz4Bjj1jie/WUPVJ59fGhDkqJay7fGYXFTIYfiNRRbRlkcBHdbzCn6ja19bwgcuPFBJABDc9RPBflmwr~-1~-1~1779441670~AAQAAAAF%2f%2f%2f%2f%2f8b+nzU7SF2LuOnXg+lK0383CupQF5BamWgMByB4hq5%2fz%2fDkXeR%2fMaVTS3%2f%2fXT+TmZG4ehOu%2f9iBkjWQ5ATfYzGW0tFd0M6q7N0w0yjymWOKnk3qoqU0sPZX6d261Z2aVzYMUfE%3d~-1; bm_lso=688BBB8BD9F1F57BDAAFECDDB469A921D54188AF0505B11B1DA945738DCBFB4C~YAAQnvQ3F/12K0qeAQAAsJrRTge1J9wPOCcF2gsHABKp1RpD4cgxCBebMPufGY3tDXOSKhEhocnC2omgI/ul2SPMYOk6BELhltCDg+NOXr2MFDY71yjV35VYtEkhkjlPK9eZfgGDxlVYvKNqRbqn2BBCSf129Uw2/YVqQPgD7lZdr4KduOolN6etMZLrjiHdLkgX3N9eKzMse0hsIITqk+CzueXNFStigqoRND0+rMlqThynZKD6vsN/VZ2JrXI/Np/6BzEEZKW/DMm5zJi3tTko0px6j+r9rrr6zuJoAPZ16XGnIzJWXGREGu+FNPZvdY3EA+lZjpiTNEild9fI3Gm6OnJZ0/ErtMXbv1lU5JkzxjAnNVnrJpoIw89nQbnCdqzfTWbF1Ps2j/tnCvqkO5mqM0OsqloUAmQORFTNOo/BRUUkObWYS8GPGvr0N0nHooAZ8K03f9o40K95Gf2OduutxYoGyCRd9+p8eQ==~1779438821541; NYK_PCOUNTER=5; _gcl_aw=GCL.1779438823.Cj0KCQjw_b_QBhCSARIsAP6hR4dbqeLhZojhzbAfWJmuCHUYOc9U5gMgYiu8eZ17w5clE5Cg1Th7YRkaAo-WEALw_wcB; WZRK_S_WRK-4W9-R55Z=%7B%22p%22%3A5%2C%22s%22%3A1779438071%2C%22t%22%3A1779438822%7D; _hp5_let.2101732631=1779438823443; _hp5_meta.2101732631=%7B%22setPath%22%3A%7B%7D%2C%22userId%22%3A%223131100446034875%22%2C%22sessionId%22%3A%221442157158668360%22%2C%22sessionProperties%22%3A%7B%22time%22%3A1779438072270%2C%22id%22%3A%221442157158668360%22%2C%22initial_pageview_info%22%3A%7B%22time%22%3A1779438072270%2C%22id%22%3A%224036377808754521%22%2C%22title%22%3A%22Nykaa%20Fashion%20%E2%80%93%20Online%20Shopping%20of%20Clothes%20%26%20Accessories%20from%20Top%20Designers%22%2C%22url%22%3A%7B%22domain%22%3A%22www.nykaafashion.com%22%2C%22path%22%3A%22%2F%22%2C%22query%22%3A%22%3Futm_content%3Dads%26utm_source%3DGooglePaid%26utm_medium%3DSearch%26utm_campaign%3DSearch_NykaaFashion%26utm_term%3DBrand_Core%26gad_source%3D1%26gad_campaignid%3D1672430043%26gbraid%3D0AAAAAC968R2GSdiA8aYmMRZUhlrZUCebb%26gclid%3DCj0KCQjw_b_QBhCSARIsAP6hR4dbqeLhZojhzbAfWJmuCHUYOc9U5gMgYiu8eZ17w5clE5Cg1Th7YRkaAo-WEALw_wcB%22%2C%22hash%22%3A%22%22%7D%7D%2C%22search_keyword%22%3A%22%22%2C%22referrer%22%3A%22https%3A%2F%2Fwww.google.com%2F%22%2C%22utm%22%3A%7B%22source%22%3A%22GooglePaid%22%2C%22medium%22%3A%22Search%22%2C%22term%22%3A%22Brand_Core%22%2C%22content%22%3A%22ads%22%2C%22campaign%22%3A%22Search_NykaaFashion%22%7D%7D%7D; _cs_id=831a610c-0d83-a80b-9a3a-f9fb9a9ef844.1779438072.1.1779438823.1779438072.1768794831.1813602072370.1.x; _cs_s=5.0.U.9.1779440773741; bm_s=YAAQnvQ3F1QTLkqeAQAAdyrUTgUN9GjPHI/hk/POyjdRgVhWZPjCnml7pY8ektxehhxrvDo4MENM2fPgH+4FZU8RM+CqhgKxWMt7EzPaYjbs79pGfqXKYodDkGfxi/jXaZLsedoXmTP77hPIGDf4QMgE4EISrTDwXy1coCxocRra/SkKsd6ItnP5HdquSzA1a2hcBXYmK/FCld9UONhCfui+sgB3yTmavMOhFvxtMbyJUa6g6uOC0nh2GlESnhdwy56av0pKhmrm7AxPc37Es9RlOaizicIwP/J0iFPAR1BDfBxfalYTLPRhH1oyTknAXI7HUxMO773bffG2SORw5+FD3lHiAiwgtfKw2+V1r2DMPjoVryOQoY2r22prKhXZ9SNveE0vb/fa/OQIAr2ncweHHWkMHjb+xCoxm/NAbNFNTBGDi/iUoBHewLX5Kt0d5lMw+QNNCKQQNa8JFWLWZzOvhL6vmxcuT42jeKhUJ+trVKqMG5f2LUTNL38yCy5/4i2Ha7a7lVdA7zI+s41zLrQBqp09eL1tgEtj/ANWGa09ZDOqP61PCoo2SKKagXyX+0xRn+HsBj3FXDAlvLJKWYCMURz1Hp/qAS2p3be+DH5NP4iR/CSiCVvrtQEe82O+IjrL+LrResKwR5aOV2vYfe0gMBABKxy8yrAw74zaruOA+U+GphcAWxVh96expvWgqFIxSt8k6u1q3mDPu5YVWHvUJ2HSgPR8Lw4tR10BS+P1drqCwOR+YkJJSx6oRoa1S+YA549Xz/Zga/zk5NvpFpVrEund7ATBMzAnVbrssQLRlUVwnwja5SrqgJGJn1KgoQNQvo8g/nGq7xm7BGMQ+7qrCy9/hWFY2hK7zkoKnQAJxSskKGfT9p/s2WPPcKtXodXL7BfM1iIKzI5+DH2YvLelxRPe; _clsk=1mn0w9d%5E1779438988151%5E10%5E0%5Ex.clarity.ms%2Fcollect; _ga_DZ4MXZBLKH=GS2.1.s1779438071$o1$g1$t1779438988$j60$l0$h0; NYK_ECOUNTER=247"
+          }
+        ],
+        "url": {
+          "raw": "https://www.nykaafashion.com/rest/appapi/V2/categories/products?PageSize=36&filter_format=v2&apiVersion=6&currency=INR&country_code=IN&deviceType=WEBSITE&sort=popularity&device_os=desktop&searchTerm=Shirts+for+Men&currentPage=6",
+          "protocol": "https",
+          "host": [
+            "www",
+            "nykaafashion",
+            "com"
+          ],
+          "path": [
+            "rest",
+            "appapi",
+            "V2",
+            "categories",
+            "products"
+          ],
+          "query": [
+            {
+              "key": "PageSize",
+              "value": "36"
+            },
+            {
+              "key": "filter_format",
+              "value": "v2"
+            },
+            {
+              "key": "apiVersion",
+              "value": "6"
+            },
+            {
+              "key": "currency",
+              "value": "INR"
+            },
+            {
+              "key": "country_code",
+              "value": "IN"
+            },
+            {
+              "key": "deviceType",
+              "value": "WEBSITE"
+            },
+            {
+              "key": "sort",
+              "value": "popularity"
+            },
+            {
+              "key": "device_os",
+              "value": "desktop"
+            },
+            {
+              "key": "searchTerm",
+              "value": "Shirts+for+Men"
+            },
+            {
+              "key": "currentPage",
+              "value": "6"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "html",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "accept",
+            "value": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"
+          },
+          {
+            "key": "accept-language",
+            "value": "en-US,en;q=0.9"
+          },
+          {
+            "key": "cache-control",
+            "value": "no-cache"
+          },
+          {
+            "key": "pragma",
+            "value": "no-cache"
+          },
+          {
+            "key": "priority",
+            "value": "u=0, i"
+          },
+          {
+            "key": "referer",
+            "value": "https://www.nykaafashion.com/catalogsearch/result/?q=Shirts+for+Men&searchType=SearchedFromSuggestions&internalSearchTerm=Shirts+for+Men&typedSearchTerm=shirts+for+men&suggestionType=query&p=9"
+          },
+          {
+            "key": "sec-ch-ua",
+            "value": "\"Chromium\";v=\"148\", \"Google Chrome\";v=\"148\", \"Not/A)Brand\";v=\"99\""
+          },
+          {
+            "key": "sec-ch-ua-mobile",
+            "value": "?0"
+          },
+          {
+            "key": "sec-ch-ua-platform",
+            "value": "\"Windows\""
+          },
+          {
+            "key": "sec-fetch-dest",
+            "value": "document"
+          },
+          {
+            "key": "sec-fetch-mode",
+            "value": "navigate"
+          },
+          {
+            "key": "sec-fetch-site",
+            "value": "same-origin"
+          },
+          {
+            "key": "sec-fetch-user",
+            "value": "?1"
+          },
+          {
+            "key": "upgrade-insecure-requests",
+            "value": "1"
+          },
+          {
+            "key": "user-agent",
+            "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+          },
+          {
+            "key": "Cookie",
+            "value": "NF_LN=true; _fbp=fb.1.1779441270411.22528137241353254; _clck=1lifqod%5E2%5Eg69%5E0%5E2333; _cs_c=0; bcookie=7539cf3f-1862-4035-a0bf-c1a729c71837; EXP_login-experience=login-experience-a; EXP_new-relic-client=variant1; EXP_rating-review-v2=rating-review-v2-a; EXP_fe-api-migration-ab=fe-api-migration-a; EXP_mweb-vector-search=mweb-vector-search-b; EXP_mweb-new-user-ranking=sept_popularity_variant1; EXP_UPDATED_AT=1779350615974; EXP_SSR_CACHE=07ef6141d581b99cacac8db6c0608bff; bm_ss=ab8e18ef4e; tm_stmp=1779441272622; rum_abMwebSort=21; EXP_add-to-cart-nudge=atc-a; PHPSESSID=b5fccbd9ab3f474c9ee786ff88ae653d; _gcl_au=1.1.526787438.1779441274; _gcl_aw=GCL.1779441274.Cj0KCQjw_b_QBhCSARIsAP6hR4dbqeLhZojhzbAfWJmuCHUYOc9U5gMgYiu8eZ17w5clE5Cg1Th7YRkaAo-WEALw_wcB; NYK_VISIT=7539cf3f-1862-4035-a0bf-c1a729c71837~1779441273789; EXP_prod=prod-b; _ga=GA1.1.1385300574.1779441274; EXP_search_dn_widgets=search_dn_widgets-a; WZRK_G=bc5f2cf2d1ef4520b08c4c3d86b154ee; EXP_checkout-ssr-mweb=variant-pci; EXP_checkout-ssr-dweb=variant-pci; _hp5_event_props.2101732631=%7B%7D; EXP_login-nudge-plp=Variant1; EXP_speculation-rule-cart-ab=speculation-rule-cart-a; EXP_postorder_variant_ab=postorder_default_A; EXP_gamification-nudge=gamification-nudge-b; EXP_account_order_carousel=account_order_carousel-a; EXP_image-search=image-search-a; bm_so=520825E5B6ED9F99B9640CA6C315D3DEA168D1E72239FA1D8531635A75FAF948~YAAQlfQ3F+pfGS2eAQAALlv3TgdolTJSlgOb13hdcXgesfB8ijhNAvJK6b9cjHQBpCXieR7OdPQ+01NTI84/bcv4q2+utD+WDuxhQiKzEp3YvQzAObwT8rrxNVVzMpppjExH9fSnDx/+BtiYEsDj61BMqE2a+9vjHkLxX/o/SwcZzKTWjOTTuECZ08MbegFJZavK/0gaSkGk+eTiNGbTB8G/mheQbWIJbQK+6Yq8USvlU5YShmMmemRH7xdNql2JcAcqzT05R1idy8ZJDKezKQJZPlY9xZP7lBYGiOKBpHWuLKtdDOwqs7DDe5cVwOuZwInt7RXWrv1jfDdXJ4q5ry0x/zgQa8EFbfr+o17T1mNsurMXXfd5Z+lmau0V1er2l7x8/04il1ZQj6PHnye8C4pXNtqXZB4Ux5FV03TICgvJ9cRmD49yAFdh7FldHxtRuOEqiRgdbJNkaMpaIPcmF0h+KCG9dPjXWfWUhw==; bm_sz=E7D1A75E9FDEA5CBC194662BEFF6B5A2~YAAQlfQ3F+tfGS2eAQAALlv3Th91wdADtzBleqUKGicuW9+yOaLpV5EW6QK+fBNA/kJ4BMyQPeXE7RpDaFlpju7ncdt9krN8tLv7AX1yFJIpvHZxEyskGJC+hp+r2HHz/c32XknKlhqsbiJhLuOX/HRrrkg5CAhz2cUXVnV14/poj+11VLW8xLyXP/76AkG5yQLvue67jVR2R9371W3uJUghLdDH+CLLm6+QS6h0owsP7rH6TeWe8zvcHXdOgRk5d6OVDa60jo2PPAzFYbl5QWNNQPErxjNaNckCNPKLrNk9+voPuuH3YBVSIpOUypgmLkvizGXGVTwErQ6XtaRmo0ZLgfH5GdDSDs8uNHpPAC4AbswQH2sVdrua6QYEcLk6QBsSJb9Liodi4JsAc7hlVlOtkxYChxbKaJK/kXFhESt4cNgNwi/vdlxEP0phV+xASU+qT7MouL7Y1EZMz+O9hNhSYEK4Ln4Gozo/0NWrtGejEhRBt+CFJtUOsDgvHvEigsEc2RlvhVq3iveKvnVZnnEWs4rLcn19E90t1Ty1pwFuETrh3SopOrilPhiFCXjg0tnoW4YYaMY=~3686706~3420472; _abck=B3F004CC62457259CAA61A1910320D4B~0~YAAQlfQ3FyZgGS2eAQAARVz3Tg9wFWxshD9GUdcuFYfXEpPIMy9janD7IoDyu6Xsd9tA2rCxgF0Elgry22IOeoeVqKHK/KxikTa9XnubfFUgFGSk5v2vjGVxbdhOKxbupbuDU4SY7y/httC7kRMHqRBGemarDg3l59u28jDgvgbEVOuKbM1CYq99LLN62/wEW6RIJzSTC57hk4sDKP1inofBjOOcNPVvHRze9bEas5Jqeny+dSDzq99VTPvaKxFu1HGRpcm1SS/WYXulIhUso3L8pZaR4XoAGS0KAaYKi6kQAktrlea9q/PAiifkDs+hRxk/CUbiZ1J1lKjqiVmJwtYSRHILrn0wj6D6bdMOV+g0r5H1G3aATaeOAJGMnsd+ZH/CCFZsSbn/E3utTTGaeCiy9Eq9iqRi1fJVNZctBo2IReonuB7S5mx50AyJFSIAW4j+/4r3ne4Xty3P/Vyus9cawdFP/5c42bUmjgZiNhaPCCWcFt2feb2nqus7YZxncgRc3a+u5hEevN5Km7YqStx2UqZFQqXEqGDJ9rr6kv57FCw1cjPsxBK64tdC2VHSDSH6hn0Z3Upwsu+9NULsUcNVIj59tgYLgV2jb0u3RGFpPvYGtMxG+NGEQS49zow0tRxhlGOqQlDoLi2D4CnUa9HA3x1BwWR09gJj6sAgBpVYO6k3KlxfAYYwWdLn5GR8OQ9DI4XIozJPxHllaNtRmnw6usYn0x9vmyfB4dSaC4+wMmo2LmAe7f7QpvKipYnWpuRj9RANs2AjoA9u3wfyxgTWD+Cs5h0HrOicQrQVzD14xkQv8EkgWzA+5xWwk39PbgappAqrbcgp~-1~-1~1779441670~AAQAAAAF%2f%2f%2f%2f%2f7GRIrqmeAtX1yTaB0lJQD9sodetI+VAH+OwoPat4u1ILc+L0zgwfK+GY9Wk+k5MUDiaLBOHy4Do2N4s2fm8QEPx8ezdhfHAt4hJMri5zIa+BMhThnDei8ONDo28EjUNHv%2ft7PseiqaViU68mhhC57iPieprRn+49%2fN7Cgty0ym%2f8ZfehqmWRQk3a7IboQ0eoE5+4h9pQ8v4XHN0OjbaCFyfWZiqYhN4C1rJlgxe9gAAY2c%3d~-1; bm_s=YAAQlfQ3F7pgGS2eAQAAwV73TgXE+Bwj3iif0TaB9lqJuJzEb5o2d8CIg4a4XNp8ihafV5ggDJFChXN4ttvIE4SfCchGa5rQjFKxNJHNhmzZG/dAVU3grGovg+dSyvxfJveUk1tKf8NfagM3n+lJw+RrAeF7OAaR48NPkKokxaQ4fPO+VIi7K+JJIUfANtXZeYW0k2+LAOlwwiptpaPZrGoMd+AK8E1WS8ttbu2KaD76efJPgb8JX3EFMzTcgrsEceGEJ9yUZZoRLlH3mn/Qt5HbNxMlp+DlMtgJ4L6P7m3Zdo8ND1M67ouTGXtVMcp5A9AaBr8CmZ8nlraN+zB5JNd84Tsp7PmSzF5MHAaJEnsYEO6ILyGpk3ZBgxoAmr9H9OugvAm4Bi3wzwfMyryG8EB/G6gQR1MCy2yv9vu9uxHqm/kk/c4yCeN3sSZPvS75fxHVHUcIPGDbE56Fr1ni9rEs+Dh/BCSrFqKdTvOXWmHfknQn2FWBEPShPLvU6ZoD6cioIxrZ5iUn7fzE5qmRlhNtba3GCBWnH8O1Ybi3orkzfJtNmQcX5lF5EHRF9zdNbksjKcrY6OzdncW8venWrfTkeTNM63QEdjgj/plb46jbolOvYv8DALFZ3ZQsfS5yjuTzUAz6G9NYLbAGOXNF0n2zAYYOx0e2EpaWYQ7kvmBogUgc5X0nhf2XfceuHiw592c625l0O0Ee1EG+KAuebH8Hwz0fk81yraw4mH0ZM2RX1KIlGsxjaOpgu6KguXWKbXBZe7/c+ky8hnDdOfVc7xG2/bqiIYcFbhVZ/mY+/wtEg2fsQBNLt9RTTnYOX5DFOk2TUxJAU92ctvqhyf2BaUlGzWWp216fBg8tjI24lLcOQ5ZZgXHq8jpXBSqp8/vofM276cRvcpmcpCPyG0T1/QyCD6GT; NYK_PCOUNTER=2; _ga_DZ4MXZBLKH=GS2.1.s1779441274$o1$g1$t1779441295$j39$l0$h0; NYK_ECOUNTER=36; WZRK_S_WRK-4W9-R55Z=%7B%22p%22%3A17%2C%22s%22%3A1779438071%2C%22t%22%3A1779441296%7D; _hp5_let.2101732631=1779441296653; _hp5_meta.2101732631=%7B%22userId%22%3A%225910479842587727%22%2C%22sessionId%22%3A%224482174596835789%22%2C%22sessionProperties%22%3A%7B%22time%22%3A1779441271490%2C%22id%22%3A%224482174596835789%22%2C%22initial_pageview_info%22%3A%7B%22time%22%3A1779441271490%2C%22id%22%3A%221816059875538966%22%2C%22title%22%3A%22Shop%20Designer%20Clothes%20%26%20Accessories%20Online%20from%20Top%20Indian%20Designers%20%7C%20Nykaa%20Fashion%22%2C%22previous_page%22%3A%22%2F%22%2C%22url%22%3A%7B%22domain%22%3A%22www.nykaafashion.com%22%2C%22path%22%3A%22%2Fcatalogsearch%2Fresult%2F%22%2C%22query%22%3A%22%3Fq%3DShirts%2Bfor%2BMen%26searchType%3DSearchedFromSuggestions%26internalSearchTerm%3DShirts%2Bfor%2BMen%26typedSearchTerm%3Dshirts%2Bfor%2Bmen%26suggestionType%3Dquery%26p%3D9%22%2C%22hash%22%3A%22%22%7D%7D%2C%22search_keyword%22%3A%22%22%2C%22referrer%22%3A%22https%3A%2F%2Fwww.nykaafashion.com%2F%3Futm_content%3Dads%26utm_source%3DGooglePaid%26utm_medium%3DSearch%26utm_campaign%3DSearch_NykaaFashion%26utm_term%3DBrand_Core%26gad_source%3D1%26gad_campaignid%3D1672430043%26gbraid%3D0AAAAAC968R2GSdiA8aYmMRZUhlrZUCebb%26gclid%3DCj0KCQjw_b_QBhCSARIsAP6hR4dbqeLhZojhzbAfWJmuCHUYOc9U5gMgYiu8eZ17w5clE5Cg1Th7YRkaAo-WEALw_wcB%22%2C%22utm%22%3A%7B%22source%22%3A%22%22%2C%22medium%22%3A%22%22%2C%22term%22%3A%22%22%2C%22content%22%3A%22%22%2C%22campaign%22%3A%22%22%7D%7D%2C%22setPath%22%3A%7B%7D%7D; _cs_id=c8df8d2a-0d83-a3b3-a7e2-af3120d0513a.1779441271.1.1779441296.1779441271.1768794831.1813605271504.1.x; _clsk=1mn0w9d%5E1779441296851%5E36%5E0%5Ex.clarity.ms%2Fcollect; bm_lso=520825E5B6ED9F99B9640CA6C315D3DEA168D1E72239FA1D8531635A75FAF948~YAAQlfQ3F+pfGS2eAQAALlv3TgdolTJSlgOb13hdcXgesfB8ijhNAvJK6b9cjHQBpCXieR7OdPQ+01NTI84/bcv4q2+utD+WDuxhQiKzEp3YvQzAObwT8rrxNVVzMpppjExH9fSnDx/+BtiYEsDj61BMqE2a+9vjHkLxX/o/SwcZzKTWjOTTuECZ08MbegFJZavK/0gaSkGk+eTiNGbTB8G/mheQbWIJbQK+6Yq8USvlU5YShmMmemRH7xdNql2JcAcqzT05R1idy8ZJDKezKQJZPlY9xZP7lBYGiOKBpHWuLKtdDOwqs7DDe5cVwOuZwInt7RXWrv1jfDdXJ4q5ry0x/zgQa8EFbfr+o17T1mNsurMXXfd5Z+lmau0V1er2l7x8/04il1ZQj6PHnye8C4pXNtqXZB4Ux5FV03TICgvJ9cRmD49yAFdh7FldHxtRuOEqiRgdbJNkaMpaIPcmF0h+KCG9dPjXWfWUhw==~1779441297390; _cs_s=3.0.U.9.1779443105960"
+          }
+        ],
+        "url": {
+          "raw": "https://www.nykaafashion.com/campus-sutra-men-multi-color-regal-foliage-shirt/p/19110413",
+          "protocol": "https",
+          "host": [
+            "www",
+            "nykaafashion",
+            "com"
+          ],
+          "path": [
+            "campus-sutra-men-multi-color-regal-foliage-shirt",
+            "p",
+            "19110413"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

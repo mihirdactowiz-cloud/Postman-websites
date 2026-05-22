@@ -1,0 +1,156 @@
+{
+  "info": {
+    "_postman_id": "d6b3e7d2-02cb-4b79-a1e3-502dcffc0f20",
+    "name": "trip",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "54364030",
+    "_collection_link": "https://go.postman.co/collection/54364030-d6b3e7d2-02cb-4b79-a1e3-502dcffc0f20?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "search",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "accept",
+            "value": "application/json"
+          },
+          {
+            "key": "accept-language",
+            "value": "en-US,en;q=0.9"
+          },
+          {
+            "key": "cache-control",
+            "value": "no-cache"
+          },
+          {
+            "key": "content-type",
+            "value": "application/json"
+          },
+          {
+            "key": "currency",
+            "value": "INR"
+          },
+          {
+            "key": "locale",
+            "value": "en-IN"
+          },
+          {
+            "key": "origin",
+            "value": "https://in.trip.com"
+          },
+          {
+            "key": "p",
+            "value": "32574639819"
+          },
+          {
+            "key": "pid",
+            "value": "105a9850-7f20-45c8-9c97-38697f653baa"
+          },
+          {
+            "key": "pragma",
+            "value": "no-cache"
+          },
+          {
+            "key": "priority",
+            "value": "u=1, i"
+          },
+          {
+            "key": "referer",
+            "value": "https://in.trip.com/hotels/?locale=en-IN&curr=INR"
+          },
+          {
+            "key": "sec-ch-ua",
+            "value": "\"Chromium\";v=\"148\", \"Google Chrome\";v=\"148\", \"Not/A)Brand\";v=\"99\""
+          },
+          {
+            "key": "sec-ch-ua-mobile",
+            "value": "?0"
+          },
+          {
+            "key": "sec-ch-ua-platform",
+            "value": "\"Windows\""
+          },
+          {
+            "key": "sec-fetch-dest",
+            "value": "empty"
+          },
+          {
+            "key": "sec-fetch-mode",
+            "value": "cors"
+          },
+          {
+            "key": "sec-fetch-site",
+            "value": "same-origin"
+          },
+          {
+            "key": "trip-trace-id",
+            "value": "1779457098567.d8cap8UMZbds-1779457115597-1878980637"
+          },
+          {
+            "key": "user-agent",
+            "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+          },
+          {
+            "key": "x-traceid",
+            "value": "1779457098567.d8cap8UMZbds-1779457115597-1878980637"
+          },
+          {
+            "key": "Cookie",
+            "value": "GUID=09034038416004449105; GUID.sig=iTLimbAMdUn-oDdR2KaoiXmcRYnwfxcjwXf6W4dm38w; UBT_VID=1779457098567.d8cap8UMZbds; ibu_online_jump_site_result={\"isShowSuggestion\":false}; ibulanguage=EN; ibulocale=en_in; cookiePricesDisplayed=INR; ibu_country=IN; ibu_cookie_strict=0; _ga=GA1.1.1310481557.1779457099; ubtc_trip_pwa=0; x-ctx-user-recognize=IS_EU; _tp_search_latest_channel_name=hotels; _fwb=82d5u5HY2LEw3XtT1thBZ0.1779457103717; _gcl_au=1.1.58291344.1779457105; ibusite=IN; ibugroup=trip; IBU_TRANCE_LOG_P=32574639819; _abtest_userid=02cd4dda-dcc8-4028-ab2a-b4774bfa1b74; devicePixelRatio=1.5; _bfa=1.1779457098567.d8cap8UMZbds.1.1779457100132.1779457106543.1.2.10320668150; wcs_bt=s_33fb334966e9:1779457112; tncr=0; _uetsid=81c433d055e311f1a496d566f2f8ab5a; _uetvid=81c7c6c055e311f1aed0175f0d32cb02; g_state={\"i_l\":0,\"i_ll\":1779457112896,\"i_b\":\"MqI4e0m0kyQ9W+/9zD1zoeMhrK5piRV0NsERFt6tVuY\",\"i_e\":{\"enable_itp_optimization\":0},\"i_et\":1779457112886}; _ga_X437DZ73MR=GS2.1.s1779457098$o1$g1$t1779457112$j46$l0$h0"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"code\":0,\"codeType\":\"\",\"keyWord\":\"Ahmedabad\",\"searchType\":\"D\",\"scenicCode\":0,\"cityCodeOfUser\":0,\"searchConditions\":[{\"type\":\"D_PROVINCE\",\"value\":\"T\"},{\"type\":\"SupportNormalSearch\",\"value\":\"T\"},{\"type\":\"DisplayTagIcon\",\"value\":\"F\"}],\"head\":{\"platform\":\"PC\",\"clientId\":\"1779457098567.d8cap8UMZbds\",\"bu\":\"ibu\",\"group\":\"TRIP\",\"aid\":\"\",\"sid\":\"\",\"ouid\":\"\",\"caid\":\"\",\"csid\":\"\",\"couid\":\"\",\"region\":\"IN\",\"locale\":\"en-IN\",\"timeZone\":\"5.5\",\"currency\":\"INR\",\"p\":\"32574639819\",\"pageID\":\"10320668150\",\"deviceID\":\"PC\",\"clientVersion\":\"0\",\"frontend\":{\"vid\":\"1779457098567.d8cap8UMZbds\",\"sessionID\":\"1\",\"pvid\":\"2\"},\"extension\":[{\"name\":\"cityId\",\"value\":\"\"},{\"name\":\"checkIn\",\"value\":\"\"},{\"name\":\"checkOut\",\"value\":\"\"},{\"name\":\"region\",\"value\":\"IN\"}],\"tripSub1\":\"\",\"qid\":\"\",\"pid\":\"105a9850-7f20-45c8-9c97-38697f653baa\",\"hotelExtension\":{},\"cid\":\"1779457098567.d8cap8UMZbds\",\"traceLogID\":\"7f3cfb2d113ac\",\"ticket\":\"\",\"href\":\"https://in.trip.com/hotels/?locale=en-IN&curr=INR\"}}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://in.trip.com/htls/getKeyWordSearch?htl_customtraceid=NTcwZmYzNDEtNWZmZi00ZWZjLTljZmQtMmJhNjkzMjZmNjAz&x-traceID=1779457098567.d8cap8UMZbds-1779457115597-1878980637",
+          "protocol": "https",
+          "host": [
+            "in",
+            "trip",
+            "com"
+          ],
+          "path": [
+            "htls",
+            "getKeyWordSearch"
+          ],
+          "query": [
+            {
+              "key": "htl_customtraceid",
+              "value": "NTcwZmYzNDEtNWZmZi00ZWZjLTljZmQtMmJhNjkzMjZmNjAz"
+            },
+            {
+              "key": "x-traceID",
+              "value": "1779457098567.d8cap8UMZbds-1779457115597-1878980637"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "all_product",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "html",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}

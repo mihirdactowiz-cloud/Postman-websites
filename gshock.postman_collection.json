@@ -1,0 +1,416 @@
+{
+  "info": {
+    "_postman_id": "6ab88f7c-d504-492e-8ccd-3374ac0d482d",
+    "name": "gshock",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "54364030",
+    "_collection_link": "https://go.postman.co/collection/54364030-6ab88f7c-d504-492e-8ccd-3374ac0d482d?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "suggestions",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "accept",
+            "value": "application/json, text/plain, */*"
+          },
+          {
+            "key": "accept-language",
+            "value": "en-US,en;q=0.9"
+          },
+          {
+            "key": "cache-control",
+            "value": "no-cache"
+          },
+          {
+            "key": "origin",
+            "value": "https://www.casio.com"
+          },
+          {
+            "key": "pragma",
+            "value": "no-cache"
+          },
+          {
+            "key": "priority",
+            "value": "u=1, i"
+          },
+          {
+            "key": "referer",
+            "value": "https://www.casio.com/"
+          },
+          {
+            "key": "sec-ch-ua",
+            "value": "\"Chromium\";v=\"148\", \"Google Chrome\";v=\"148\", \"Not/A)Brand\";v=\"99\""
+          },
+          {
+            "key": "sec-ch-ua-mobile",
+            "value": "?0"
+          },
+          {
+            "key": "sec-ch-ua-platform",
+            "value": "\"Windows\""
+          },
+          {
+            "key": "sec-fetch-dest",
+            "value": "empty"
+          },
+          {
+            "key": "sec-fetch-mode",
+            "value": "cors"
+          },
+          {
+            "key": "sec-fetch-site",
+            "value": "cross-site"
+          },
+          {
+            "key": "user-agent",
+            "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+          }
+        ],
+        "url": {
+          "raw": "https://finder.api.mf.marsflag.com/api/v1/finder_service/documents/af6d818c/suggest?q=GBD-200-1&input_encoding=utf8&number_per_suggestion=10",
+          "protocol": "https",
+          "host": [
+            "finder",
+            "api",
+            "mf",
+            "marsflag",
+            "com"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "finder_service",
+            "documents",
+            "af6d818c",
+            "suggest"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "GBD-200-1"
+            },
+            {
+              "key": "input_encoding",
+              "value": "utf8"
+            },
+            {
+              "key": "number_per_suggestion",
+              "value": "10"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Search",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "accept",
+            "value": "application/json, text/plain, */*"
+          },
+          {
+            "key": "accept-language",
+            "value": "en-US,en;q=0.9"
+          },
+          {
+            "key": "cache-control",
+            "value": "no-cache"
+          },
+          {
+            "key": "origin",
+            "value": "https://www.casio.com"
+          },
+          {
+            "key": "pragma",
+            "value": "no-cache"
+          },
+          {
+            "key": "priority",
+            "value": "u=1, i"
+          },
+          {
+            "key": "referer",
+            "value": "https://www.casio.com/"
+          },
+          {
+            "key": "sec-ch-ua",
+            "value": "\"Chromium\";v=\"148\", \"Google Chrome\";v=\"148\", \"Not/A)Brand\";v=\"99\""
+          },
+          {
+            "key": "sec-ch-ua-mobile",
+            "value": "?0"
+          },
+          {
+            "key": "sec-ch-ua-platform",
+            "value": "\"Windows\""
+          },
+          {
+            "key": "sec-fetch-dest",
+            "value": "empty"
+          },
+          {
+            "key": "sec-fetch-mode",
+            "value": "cors"
+          },
+          {
+            "key": "sec-fetch-site",
+            "value": "cross-site"
+          },
+          {
+            "key": "user-agent",
+            "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+          }
+        ],
+        "url": {
+          "raw": "https://finder.api.mf.marsflag.com/api/v1/finder_service/documents/af6d818c/search?q=gbd-200-1&page_number=1&number_per_page=10&sort_by=score&doctype=all",
+          "protocol": "https",
+          "host": [
+            "finder",
+            "api",
+            "mf",
+            "marsflag",
+            "com"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "finder_service",
+            "documents",
+            "af6d818c",
+            "search"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "gbd-200-1"
+            },
+            {
+              "key": "page_number",
+              "value": "1"
+            },
+            {
+              "key": "number_per_page",
+              "value": "10"
+            },
+            {
+              "key": "sort_by",
+              "value": "score"
+            },
+            {
+              "key": "doctype",
+              "value": "all"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "stock",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept-Language",
+            "value": "en-US,en;q=0.9"
+          },
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          },
+          {
+            "key": "Connection",
+            "value": "keep-alive"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Magento-Customer-Group",
+            "value": "b6589fc6ab0dc82cf12099d1c2d40ab994e8410c"
+          },
+          {
+            "key": "Magento-Environment-Id",
+            "value": "37dafda3-7efa-4ce8-9368-1960e6c9eff9"
+          },
+          {
+            "key": "Magento-Store-Code",
+            "value": "malaysia_store"
+          },
+          {
+            "key": "Magento-Store-View-Code",
+            "value": "malaysia_store_view"
+          },
+          {
+            "key": "Magento-Website-Code",
+            "value": "my"
+          },
+          {
+            "key": "Origin",
+            "value": "https://www.casio.com"
+          },
+          {
+            "key": "Pragma",
+            "value": "no-cache"
+          },
+          {
+            "key": "Referer",
+            "value": "https://www.casio.com/"
+          },
+          {
+            "key": "Sec-Fetch-Dest",
+            "value": "empty"
+          },
+          {
+            "key": "Sec-Fetch-Mode",
+            "value": "cors"
+          },
+          {
+            "key": "Sec-Fetch-Site",
+            "value": "cross-site"
+          },
+          {
+            "key": "User-Agent",
+            "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+          },
+          {
+            "key": "X-Api-Key",
+            "value": "6de50753109441edb5b943a3fdf1f979"
+          },
+          {
+            "key": "sec-ch-ua",
+            "value": "\"Chromium\";v=\"148\", \"Google Chrome\";v=\"148\", \"Not/A)Brand\";v=\"99\""
+          },
+          {
+            "key": "sec-ch-ua-mobile",
+            "value": "?0"
+          },
+          {
+            "key": "sec-ch-ua-platform",
+            "value": "\"Windows\""
+          }
+        ],
+        "body": {
+          "mode": "graphql",
+          "graphql": {
+            "query": "\n      query{products(skus:[\"GMW-BZ5000D-1DR\"]){\n        __typename\n        externalId\n        sku\n        name\n        addToCartAllowed\n        inStock\n        lowStock\n        links {\n          product {\n            sku\n          }\n          linkTypes\n        }\n        attributes(roles: []) {\n          name\n          value\n        }\n        ... on SimpleProductView {\n          price {\n            final {\n              amount {\n                value\n                currency\n              }\n            }\n            regular {\n              amount {\n                value\n                currency\n              }\n            }\n            roles\n          }\n        }\n        ... on ComplexProductView {\n          options {\n            id\n            title\n            required\n            multi\n            values {\n              id\n              title\n              inStock\n              ... on ProductViewOptionValueProduct {\n                title,\n                quantity,\n                isDefault,\n                product {\n                  sku\n                  shortDescription\n                  name\n                  price {\n                    final {\n                      amount {\n                        value\n                        currency\n                      }\n                    }\n                    regular {\n                      amount {\n                        value\n                        currency\n                      }\n                    }\n                    roles\n                  }\n                }\n              }\n              ... on ProductViewOptionValueSwatch {\n                id\n                title\n                type\n                value\n              }\n            }\n          }\n          priceRange {\n            maximum {\n              final {\n                amount {\n                  value\n                  currency\n                }\n              }\n              regular {\n                amount {\n                  value\n                  currency\n                }\n              }\n              roles\n            }\n            minimum {\n              final {\n                amount {\n                  value\n                  currency\n                }\n              }\n              regular {\n                amount {\n                  value\n                  currency\n                }\n              }\n              roles\n            }\n          }\n        }\n      }\n    }\n    ",
+            "variables": ""
+          }
+        },
+        "url": {
+          "raw": "https://catalog-service.adobe.io/graphql",
+          "protocol": "https",
+          "host": [
+            "catalog-service",
+            "adobe",
+            "io"
+          ],
+          "path": [
+            "graphql"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "page_info",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "accept",
+            "value": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"
+          },
+          {
+            "key": "accept-language",
+            "value": "en-US,en;q=0.9"
+          },
+          {
+            "key": "cache-control",
+            "value": "no-cache"
+          },
+          {
+            "key": "pragma",
+            "value": "no-cache"
+          },
+          {
+            "key": "priority",
+            "value": "u=0, i"
+          },
+          {
+            "key": "referer",
+            "value": "https://gshock.casio.com/"
+          },
+          {
+            "key": "sec-ch-ua",
+            "value": "\"Chromium\";v=\"148\", \"Google Chrome\";v=\"148\", \"Not/A)Brand\";v=\"99\""
+          },
+          {
+            "key": "sec-ch-ua-mobile",
+            "value": "?0"
+          },
+          {
+            "key": "sec-ch-ua-platform",
+            "value": "\"Windows\""
+          },
+          {
+            "key": "sec-fetch-dest",
+            "value": "document"
+          },
+          {
+            "key": "sec-fetch-mode",
+            "value": "navigate"
+          },
+          {
+            "key": "sec-fetch-site",
+            "value": "same-site"
+          },
+          {
+            "key": "sec-fetch-user",
+            "value": "?1"
+          },
+          {
+            "key": "upgrade-insecure-requests",
+            "value": "1"
+          },
+          {
+            "key": "user-agent",
+            "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+          },
+          {
+            "key": "Cookie",
+            "value": "__apex_test__=; bm_sz=DF32B827FE874EB5800E0EA14BDEF5BD~YAAQsvzTF9X21h6eAQAAh4/eTx8btBeQF4JH+WykcOa8iisvDcYDV2ONQsrhdasrIKo08w+9x8t71Et1JGH82eCfjkIYXivMz6ejH+3Vc3oTlWesh/Y6FS6ve00eMicIh5GMC/jFyhh4zNwZAf4LURyGSluZpjdHYETu1kJHDkOhs7KLpT6KBcfgItSBtHZyXbnrSIwQ+dyDC5Cv5gfISuAHuoXkUDpK0fW9cKgr4XIjSJUbgU1rlUfqIUy7Xbc4O8pkbFGByhXKPWocrEGPKkQ051XvXsQYXL8pykAb1m1bWNoucroRd9cS+2vmZcs+/+BFHnOLm80M2EjqGNfwZDDc6Fa+Pov+qi1lZFmM3fV/EUbbcgiNbNuSUJgJqZdpE4hyXG8Ztm+FSl/IDAsTDFHCgOhvsFCmFNtlklknSwkCdOFHfkLKY8IUcp/RTpX1P6ihb+Ztz7VLAN3wiKhjnttZ+RK5tSxoBIjJGTRxHftfnVi0gHzRGbx6CAiXNwAL2Ae0j8C2KLUSyUoaid6nW8uNFegDHNecqxvKyduRc4p7QERjbwI=~3354936~4470323; _abck=918D7AED9187848713578190054C8CCF~0~YAAQsvzTF+X21h6eAQAAV5HeTw8MaA0ZDr/BxCZBtUDkWvq62Q7JnA5yjxN7ecRzKK65ewMO+YTa9z74FPodS1pBZG7cx/pGPMoOsfaVFBucP6yrIvQTknNjYKWfzxWohp1Q0q9okrJtCRVdjQBysM8Czjwo7sGaRfKSohCsj4ANRvawr/x5sC9tzjN3p4OJLYMRcXh+EJgiOwIREv+Wvbz+gdGPbrtPZtgGQrGxIB5MmQ4x4ft2S376K9Q6e78SUPL+uOy5o0EYq58ZuXo3X1Gpk8mYBEfluhqv/HXlfDBsLacQvfNtYLUEYWJaNYGDsjtbnpbBEhfG3imQi10M4zm0jlQNT/VY4ciIr0ZEL4Ib0gTmso3L7QzIVGDGNBKQ9Wt4o7vh1VgB9B+Vw6RTUae0g4gdBB7vVXCuNRpjl3tVW98L3aBmV4RluzekSThKUdK3oWL1Jx2PuEud3pRyHHgH7Y/R1HTS7RtGvuaT3VuEu87JS58DI9Em6RCbs4i2TdyDQXalb1Cm10mdQxDNHes3rwh5YhidA5pzQDZOKkTnPxM7Q68uWVjSRxuEr4rA5VfuSdQhY1vBllJpV0cjrlsi4ZWLQOcJy2a1VGY6th6h+fftlrht6st9MJc6BovVf9MdDcVrRIcMyGr1Ob/iAOY=~-1~-1~-1~AAQAAAAF%2f%2f%2f%2f%2f9MtZfXWYyqXbdTYckGm438f34N3Zcqha%2fhO8BEPJ6zr4DCvjQsCZVWCrcKmiHgbmG7xYkaFnqtpXaX7ncfexcy5OfgwKwGe59YD~-1; _cs_id=7729edad-0d83-adc0-84ca-1a4613b06e73.1779447856.2.1779456448.1779455969.1756701352.1813611856344.1.x; IR_19366=1779456449601%7C0%7C1779456449601%7C%7C; _ga_G8JNRQBG5K=GS2.1.s1779455972$o1$g1$t1779456450$j42$l0$h0; mbox=PC#8f4f7fcb745e495a81e3fbbd74add1d7.38_0#1842701253|session#fa83f1d123f74a57b95106b622310b7f#1779458313; s_sq=%5B%5BB%5D%5D; RT=\"z=1&dm=www.casio.com&si=ce9a5bf5-7f1a-4d9d-97cc-33a7268f4b2c&ss=mpgrm2px&sl=l&tt=2hda&bcn=%2F%2F684d0d41.akstat.io%2F&obo=1&ld=6tds4\"; bm_s=YAAQsvzTF4z31h6eAQAAiLPeTwUnCEJkODdD7S5xN+Sc88zlm63wnv3xKPN1O5aIsL60JWVgKIts+COr6fRVznip16rissUZP/H/U2gqq0ss4OQ3Sw4khlS5rja6Nr9Gb60Kv2CjWBUNw7w6fMWyvSrtl/cXMC09dTTMNxBBj9rNQOTNizXAKZ2EU56JuGjLTqybCT32+Bx3dJc8Y9mtBL4hs0dY4LkshQk+UL21efCfLdGdvRmvhht+GOeGen3mACHwdjmyNXPcYTYCzggMatQ+TBztPispgPIjy4vUM1VU9V6sP2SGxC71ag9TOmVZ892U7nNWFUUvhwLiQ1JcvHdxwM5wSj3RDiM4ochUHFavo+HYhJUmdWpvX6RQoCn/2/FKaGqftw1j70IugegD6z3TclAOoIwSCCwPnWnYBx2X/hdHYMcV3tU77r+NVALt6Er6SK0Ny2lpTq+f/K52KFmG2ns5Owg1kM1w1zr/4ceN2LZtXYQCfrhnkB9fBA3tAIr876ylOKzlhKsm8GQFZc5lsgvpiLHjxhxO2vARoDWTIrKJs+6m/5e8NQXlO+F2VCvUjC3KVa/UV7t47VB9tL/lWeCrFioD3vYl3gf5hx8uirnHzB1TxubpeOUj9AMYv8yF6y2VaERXv7P+BYzdmOG52s4nWTRvtR1DZqtBTK+oV2rod5dYUpTBsUBJ4dh1XQGDzpi1Au8w0QQfP/4CzP80XBKSTMLXC5kiHmYftOIxD4yXO8Bp6JL8vwW9FNPlZu5n774SN9LykjeTKipyAPCSpZ+Q+//oLiPcHmsmmV6NfpHzGILwmU8yB8AMXInnj7aqdR8cdUxYLyigEB8T1Fs+6YTIytoZzQ8bk261F/cs/5tX4PU4mzgoz1N5imRYTl1EHs4qFb/KXtsj; bm_lso=A28D432B51E55C77E23138C1AFA510AE0FE188E9059490BD27C09CA958A86266~YAAQsvzTF1L11h6eAQAABE/eTwcqu/121D1c8GL7zjE4sq6AJ/YBXDqAv3RJrsk46B8x/mV6QtNZuzQb25Pxv0MtbwZazDFWm1rBBjF10UC0U9oLMsALl9KmTdHycpA+MFjlKgm1R5eCLWPKeMP4Dj5a6AkJYZbz3fmCTaei7jvWdgMmj9srPQGVzywr4+D9E88N9/9ylHsr3FNoGYYTj74KlA8hkF5GaH57JxZ4RLL/h5EZgXy0jFzxCkN/Gx/KZn0UZRYIVM5NsBGsPpWs2iKN6UfOoiajAiu9NyrEGPgu2d4/RiPDmsKpZMMCtJGnRyJZOs1inawZ0DpzjrlwcaaN9XYomUyptq9WnTt8y/ilgDTkCZPE9wl6pVglH3taN5LFWSMox0Ezic66z44F1gV6E1z8nTfCLIT269dx1IuHTiHUypU/rPVJg4xVRmSh2DksO75KghP9SsS4ZwEa49PITA==~1779456455790; bm_sv=EDB242F3AAB012021C9EBBE3B5DD0EC6~YAAQsvzTF5P31h6eAQAAuLTeTx9hu6tCwdNiGnAA07XeuP26ctQhW4E8iIDjKNfTKxAxZX8R3LXTyevb6xD1cckYzx/PNnLCMUTy8rHPsorfMQiE/rRu6FJZl8kaDYA8Umh+LQdLWZyR3yZ656H5bOewddKplty2BznMlyCRJkCBc1TnIG4s5qvn2s7qZjcWUW2lWpumJ65amQHBMg9al2m+mdF3skFOBbjmo+2IjCLo6di8hFNSu1OvNP1JojCFdA==~1; _cs_s=20.5.U.9.1779458369102; kndctr_21C233CF62178F4E0A495FDD_AdobeOrg_cluster=sgp3; kndctr_21C233CF62178F4E0A495FDD_AdobeOrg_identity=CiYxMzAxNTUzNTk5ODc4MTQ2MjYyMDQ4MzE0MzQzMTk3NzIwODc5NlIRCLrYgv_kMxgBKgRTR1AzMAPwAbrYgv_kMw==; kndctr_21C233CF62178F4E0A495FDD_AdobeOrg_consent=general=in"
+          }
+        ],
+        "url": {
+          "raw": "https://www.casio.com/my/watches/gshock/product.GMW-BZ5000D-1/",
+          "protocol": "https",
+          "host": [
+            "www",
+            "casio",
+            "com"
+          ],
+          "path": [
+            "my",
+            "watches",
+            "gshock",
+            "product.GMW-BZ5000D-1",
+            ""
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
